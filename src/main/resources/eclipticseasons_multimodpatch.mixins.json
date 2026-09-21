@@ -38,7 +38,6 @@
     "modules.ambientsounds.MixinBiomeEnvironment",
     "modules.immersive_weathering.MixinTempBundle$MixinClientIceBlockOverride",
     "modules.journeymap.MixinBlockMD",
-    "modules.journeymap.MixinMapPlayerTask",
     "modules.particlerain.MixinParticleSpawner",
     "modules.particlerain.MixinWeatherParticleSpawner",
     "modules.particlerain.MixinWeatherRendererMixin",
