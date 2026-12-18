@@ -207,8 +207,8 @@ dependencies {
     compileOnly("curse.maven:cold-sweat-506194:7370181")
 //    runtimeOnly("curse.maven:cold-sweat-506194:7370181")
 
-    compileOnly "curse.maven:in-control-257356:6677543"
-    runtimeOnly "curse.maven:in-control-257356:6677543"
+    compileOnly "curse.maven:in-control-257356:10380163"
+    runtimeOnly "curse.maven:in-control-257356:10380163"
 
     compileOnly "curse.maven:minecolonies-245506:6844367"
 
