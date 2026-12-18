@@ -292,8 +292,8 @@ dependencies {
     compileOnly fg.deobf("curse.maven:cold-sweat-506194:7370183")
 //    onlyMainRuntimeOnly fg.deobf("curse.maven:cold-sweat-506194:7370183")
     compileOnly fg.deobf("curse.maven:dynamictrees-252818:7502488")
-    compileOnly fg.deobf("curse.maven:in-control-257356:6932951")
-//    onlyMainRuntimeOnly fg.deobf("curse.maven:in-control-257356:6932951")
+    compileOnly fg.deobf("curse.maven:in-control-257356:10380144")
+//    onlyMainRuntimeOnly fg.deobf("curse.maven:in-control-257356:10380144")
 
 //    onlyMainRuntimeOnly fg.deobf("curse.maven:diagonal-walls-969422:5918171")
 //    onlyMainRuntimeOnly fg.deobf("curse.maven:puzzles-lib-495476:6918565")

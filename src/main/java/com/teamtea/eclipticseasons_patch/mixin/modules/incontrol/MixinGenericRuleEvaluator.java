@@ -1,6 +1,7 @@
 package com.teamtea.eclipticseasons_patch.mixin.modules.incontrol;
 
 
+import com.google.gson.JsonObject;
 import com.llamalad7.mixinextras.sugar.Local;
 import com.teamtea.eclipticseasons.api.EclipticSeasonsApi;
 import com.teamtea.eclipticseasons.api.constant.solar.Season;
@@ -78,14 +79,14 @@ public abstract class MixinGenericRuleEvaluator {
     @Inject(at = {@At(value = "HEAD")},
             method = {"addChecks"},
             remap = false)
-    private void eclipticseasons_multimodpatch$addChecks(AttributeMap map, CallbackInfo ci) {
+    private void eclipticseasons_multimodpatch$addChecks(AttributeMap attributes, JsonObject source, CallbackInfo ci) {
         if (IC.Config.enable.get()) {
-            map.consumeAsList(ICHook.VALID_TERMS, (sl) -> {
+            attributes.consumeAsList(ICHook.VALID_TERMS, (sl) -> {
                 ICHook.ValidTerms validTerms = ICHook.ValidTerms.of(sl);
                 this.checks.add((event, query) ->
                         validTerms.matches(ICHook.fetchLevel(event, query)));
             });
-            map.consumeAsList(ICHook.SURFACE_BIOMES, (sl) -> {
+            attributes.consumeAsList(ICHook.SURFACE_BIOMES, (sl) -> {
                 ICHook.SurfaceBiomeSet validTerms = ICHook.SurfaceBiomeSet.of(sl);
                 this.checks.add((event, query) ->
                         validTerms.matches(ICHook.fetchLevel(event, query), query.getPos(event)));
